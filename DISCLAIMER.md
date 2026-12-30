@@ -1,0 +1,1 @@
+This project is provided "as is" without warranty of any kind, and is shared publicly for reference and evaluation purposes only.
